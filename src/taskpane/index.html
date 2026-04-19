@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MIP Obras</title>
+
+    <!-- Office.js precisa vir do CDN oficial da Microsoft.
+         Não faz parte do bundle — o Excel exige a URL pública. -->
+    <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="addin-header">
+        <div class="brand">
+          <div class="brand-badge">MIP</div>
+          <div>
+            <div class="brand-title">MIP Obras</div>
+            <div class="brand-subtitle">Carga de Itens via Excel</div>
+          </div>
+        </div>
+        <button id="btn-sair" class="btn-sair" hidden>Sair</button>
+      </header>
+
+      <main id="root">
+        <!-- Renderizado pelo main.ts: tela de Login ou tela pós-login -->
+        <div class="carregando">Carregando…</div>
+      </main>
+    </div>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

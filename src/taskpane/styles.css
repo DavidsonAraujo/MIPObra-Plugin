@@ -1,0 +1,333 @@
+/* ─── Paleta MIP Obras ──────────────────────────────────────────────────────
+   Reusa as mesmas cores do app web (CLAUDE.md do MIP Obras).
+   ─────────────────────────────────────────────────────────────────────────── */
+:root {
+  --brand: #e8630a;
+  --brand-dark: #7a3200;
+  --bg-app: #111111;
+  --bg-card: #1e1e1e;
+  --bg-input: #2a2a2a;
+  --bg-sidebar: #222222;
+  --text: #ffffff;
+  --text-muted: #999999;
+  --border: #333333;
+  --danger: #dc2626;
+  --success: #16a34a;
+  --warning: #d97706;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg-app);
+  overflow-x: hidden;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ─── Header ──────────────────────────────────────────────────────────────── */
+.addin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: var(--bg-sidebar);
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-badge {
+  width: 36px;
+  height: 36px;
+  background: var(--brand);
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.brand-title {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.brand-subtitle {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.btn-sair {
+  background: var(--brand);
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn-sair:hover {
+  background: var(--brand-dark);
+}
+
+/* ─── Main ────────────────────────────────────────────────────────────────── */
+#root {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.carregando {
+  color: var(--text-muted);
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* ─── Card ────────────────────────────────────────────────────────────────── */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.card-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--brand);
+  border-bottom-width: 1px;
+  opacity: 1;
+}
+
+.card-title::before {
+  content: "▸ ";
+  color: var(--brand);
+}
+
+/* ─── Form ────────────────────────────────────────────────────────────────── */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.field label {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.input,
+.select {
+  background: var(--bg-input);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-size: 13px;
+  outline: none;
+  width: 100%;
+}
+
+.input:focus,
+.select:focus {
+  border-color: var(--brand);
+}
+
+.input::placeholder {
+  color: #555;
+}
+
+/* ─── Botões ──────────────────────────────────────────────────────────────── */
+.btn {
+  border: none;
+  border-radius: 4px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background 0.15s;
+}
+
+.btn-primary {
+  background: var(--brand);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: var(--brand-dark);
+}
+
+.btn-secondary {
+  background: #2563eb;
+  color: #fff;
+}
+.btn-secondary:hover {
+  background: #1d4ed8;
+}
+
+.btn-success {
+  background: var(--success);
+  color: #fff;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+.btn-ghost:hover {
+  border-color: var(--brand);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ─── Login ───────────────────────────────────────────────────────────────── */
+.login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.login h2 {
+  margin: 8px 0 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.login .subtitulo {
+  color: var(--text-muted);
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.login .card {
+  width: 100%;
+}
+
+.login-manual-toggle {
+  background: var(--bg-input);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 10px 12px;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login-manual-toggle:hover {
+  border-color: var(--brand);
+}
+
+/* ─── Alertas ─────────────────────────────────────────────────────────────── */
+.alert {
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 12px;
+}
+
+.alert-error {
+  background: rgba(220, 38, 38, 0.15);
+  color: #fca5a5;
+  border: 1px solid var(--danger);
+}
+
+.alert-info {
+  background: rgba(232, 99, 10, 0.1);
+  color: var(--text);
+  border: 1px solid var(--brand-dark);
+}
+
+.alert-checkout-warn {
+  background: rgba(217, 119, 6, 0.15);
+  color: #fde68a;
+  border: 1px solid var(--warning);
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 12px;
+}
+
+/* ─── Grid de ações ───────────────────────────────────────────────────────── */
+.acoes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+/* ─── Contador de registros ───────────────────────────────────────────────── */
+.contador {
+  background: var(--brand);
+  color: #fff;
+  border-radius: 6px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contador .numero {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.contador .rotulo {
+  font-size: 12px;
+  opacity: 0.9;
+  margin-top: 4px;
+}
+
+/* ─── Empty state ─────────────────────────────────────────────────────────── */
+.empty {
+  text-align: center;
+  padding: 32px 16px;
+  color: var(--text-muted);
+}
+
+.empty-icon {
+  font-size: 36px;
+  margin-bottom: 8px;
+}

@@ -1,0 +1,4 @@
+# Normaliza line endings: LF no repo, CRLF no Windows
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf

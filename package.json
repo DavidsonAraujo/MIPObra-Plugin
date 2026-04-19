@@ -1,0 +1,26 @@
+{
+  "name": "mipobras-excel-addin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Suplemento Excel do MIP Obras — carga em massa de Itens via checkout/checkin",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "validate": "office-addin-manifest validate manifest.xml",
+    "sideload": "office-addin-debugging start manifest.xml desktop"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "devDependencies": {
+    "@types/office-js": "^1.0.395",
+    "@vitejs/plugin-basic-ssl": "^1.1.0",
+    "office-addin-debugging": "^6.0.7",
+    "office-addin-dev-certs": "^2.0.7",
+    "office-addin-manifest": "^2.1.3",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
